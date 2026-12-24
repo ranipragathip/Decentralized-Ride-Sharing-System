@@ -1,0 +1,3 @@
+cd "C:\Users\praga\Downloads\Decentralized-Ride-Sharing-System--main\Decentralized-Ride-Sharing-System--main\ride-dapp\smart-contract"
+
+npx hardhat node

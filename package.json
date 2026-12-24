@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "ethers": "^6.17.0"
+  },
+  "devDependencies": {
+    "hardhat": "^2.22.19"
+  }
+}

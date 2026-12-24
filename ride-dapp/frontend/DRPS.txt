@@ -1,0 +1,15 @@
+cd "C:\Users\praga\Downloads\Decentralized-Ride-Sharing-System--main\Decentralized-Ride-Sharing-System--main\ride-dapp\smart-contract"
+npx hardhat node(TO GET PRIVAT AND PUBLIC ACC KEY VALUES)
+
+take new terminal
+
+s2)
+cd "C:\Users\praga\Downloads\Decentralized-Ride-Sharing-System--main\Decentralized-Ride-Sharing-System--main\ride-dapp\smart-contract"
+npx hardhat run scripts/deploy.js --network localhost(TO GET A CONTRACT DEPLOY ID)
+  
+take new terminal
+
+s3)
+cd "C:\Users\praga\Downloads\Decentralized-Ride-Sharing-System--main\Decentralized-Ride-Sharing-System--main\frontend"
+npm run dev
+
