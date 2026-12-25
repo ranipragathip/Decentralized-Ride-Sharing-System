@@ -100,7 +100,8 @@ MetaMask: add the Hardhat network (RPC: http://127.0.0.1:8545, Chain ID: 31337).
 Create a `.env` file in `ride-dapp/backend`:
 
 ```
-MONGO_URI=mongodb://localhost:27017/ride_dapp
+Example local MongoDB connection:
+mongodb://localhost:27017/ride_dapp
 ```
 
 ### 5) Start backend
