@@ -215,3 +215,24 @@ cache/
 .next/
 dist/
 build/
+# Environment secrets
+.env
+.env.local
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+
+# Build files
+.next/
+dist/
+build/
+
+# Hardhat
+artifacts/
+cache/
+
+# Private keys
+*.pem
+*.key
